@@ -6,17 +6,17 @@ The data query tool is used to both query SalesForce data and make changes to it
 
 When the data query tool is first presented it will have a generic name of SOQL in the tab and the only control within the document that will except input is the Query text editor.  To view some data, enter a valid SOQL query and then click the _DOCUMENT | Execute_ menu item in the main menu or the same button in the toolbar.  You can create a query by entering the text manually or you can drag and drop objects and fields from items in the navigation view under the Data tab.
 
-![](Data query tool_SOQL.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Data query tool_SOQL.png]]
 
 After clicking Execute, the query is sent to the SalesForce instance and the resulting data is returned and displayed below the query in a table.  The tab for the document will also be updated to display the name of the object that was queried.
 
-![](Data query tool_SOQLResults.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Data query tool_SOQLResults.png]]
 
 #### Modify data
 
 After retrieving the data you can make changes to it directly in the results table and then commit those changes back to SalesForce by clicking the _DOCUMENT | Commit_ menu item found in the main menu or by clicking the same button in the toolbar.  Note that in order to commit an update to an existing record you need to include the Id field in the initial query that brought back the data you are now editing.
 
-![](Data query tool_SOQLUpdate.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Data query tool_SOQLUpdate.png]]
 
 #### Export data
 
