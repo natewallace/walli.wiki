@@ -44,7 +44,7 @@ To view the history for a specific file, you can right click on that file and cl
 
 Lastly, there is a Delete Local Repository button on the Source control configuration dialog that can be used if you are experiencing any problems pushing your changes to the remote Git repository.  This can come in handy if for some reason the local Git repository becomes corrupted.  When you delete the local repository it will be rebuilt the next time you check in a file.
 
-**Home:** [Documentation](Documentation)
+**Home:** [Home](Home)
  
  
 
