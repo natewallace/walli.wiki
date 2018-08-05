@@ -4,7 +4,7 @@ There are several deployment tools that help you manage your deployment activiti
 
 #### Manifests
 
->![](Deployment Tools_DeployTab.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Deployment Tools_DeployTab.png]]
 
 In order to deploy components from one instance to another instance you need to list out the components that are to be moved in a file known as a manifest.  In Walli you can create and populate a manifest in several ways.  No matter how you create a manifest they will all be stored in the Manifests folder which can be found by clicking on the Local tab in the navigation view and expanding the root node there.  Walli uses the same format as the SalesForce ANT based deployment tools with manifests so it's easy to create and work with manifests between both Walli and SalesForce ANT as well as any other tool that uses this same format. 
 
@@ -34,7 +34,7 @@ After you have created a package it will show up in the Package folder found in 
 
 For the final step you can now deploy your package.  To deploy a package you must first open it in the content view by double clicking the package in the Local tab navigation view that you want to deploy.  Note that if you have just created a new package it will be opened for you in the content view automatically.  To deploy the package you will click the _DOCUMENT | Deploy package..._ menu item from the main menu or the same item found in the main toolbar.  This will bring up a prompt that will require you to enter a few things.
 
-![](Deployment Tools_DeployDialog.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Deployment Tools_DeployDialog.png]]
 
 * Check Only.  Check this check box if you don't want to actually deploy your package but would like to test that the deployment will work.
 * Run All Tests.  Check this check box if you want to run all of the unit tests in the instance when you deploy your package.  Not that if any of the unit tests fail when this check box is checked your package will not be deployed.
@@ -42,7 +42,7 @@ For the final step you can now deploy your package.  To deploy a package you mus
 
 Once you have entered the required information and clicked the Deploy button your package will be deployed as configured.  A new document is opened in the content view that will display the progress of your package deployment and will eventually indicate if it succeeded or failed.
 
-![](Deployment Tools_DeployResult.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Deployment Tools_DeployResult.png]]
 
 **Next:** [Team](Team)
  
