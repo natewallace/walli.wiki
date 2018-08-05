@@ -4,7 +4,7 @@
 
 The class editor is a document that is opened when you double click on a class item found under the _/Source/ApexClass/_ folder within the navigation view.  Every time you open the class editor, the most recent version of the classes text is loaded into the editor.  The one exception to this is if there is already a class editor open in the documents area for the class you double clicked on.  When this happens that document will be made active instead of a new document being opened.
 
-![](Class and trigger editor_ClassEditor.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Class and trigger editor_ClassEditor.png]]
 
 #### Saving
 
