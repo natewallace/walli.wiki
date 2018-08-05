@@ -4,11 +4,11 @@
 
 When you start Walli for the first time you will be presented with a blank screen and only a handful of functions that can be performed.  The first thing you will want to do is create a new project.  Projects in Walli are created and stored on the local machine and are associated with a specific SalesForce instance.  To create a project click the _SYSTEM | New project..._ menu item or click the first toolbar button which is an image of a folder with a plus sign.
 
-![](Project management_NewProjectMenu.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Project management_NewProjectMenu.png]]
 
 When you click either the menu item or the toolbar button you will be presented with a new dialog that will prompt you for your SalesForce credentials.  The credentials you enter will be used to log into the SalesForce instance that your credentials point to.  They will also be used to uniquely identify the project you are creating.  In Walli you can only create one project per unique SalesForce credential.  This is meant to keep project management simplified.
 
-![](Project management_NewProject.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Project management_NewProject.png]]
 
 After entering all of your credential details and clicking the _Save_ button the project will be created and automatically opened and you can start viewing and making changes to the SalesForce instance that is associated with the project.
 
@@ -20,7 +20,7 @@ Now that you have created a new project and it has been opened you will want to 
 
 To open a project you will need to click either the _SYSTEM | Open project..._ menu item or the second toolbar button which is an image of an open folder with an arrow.  When you click either the menu item or the button you will presented with a new dialog that asks you which project you want to open.  This dialog will list all of the projects you have created on your local machine previously.  When you double click the desired project in the list or single click it and then click the _Open_ button, that project will be opened.
 
-![](Project management_OpenProject.png)
+[[https://github.com/natewallace/walli/blob/master/docs/Project management_OpenProject.png]]
 
 ### Deleting a project
 
