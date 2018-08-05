@@ -2,7 +2,7 @@
 
 The visualforce and component editor is a document that is opened when you double click on any item found under the _/Source/ApexPage_ or _/Source/ApexComponent_ folders found in the Source tab navigation view.  Every time you open the editor, the most recent version of the items text is loaded into the editor.  The one exception to this is if there is already an editor open in the documents area for the item you double clicked on.  When this happens that document will be made active instead of a new document being opened.
 
-![](VisualForce and Component editor_VisualForceEditor.png)
+[[https://github.com/natewallace/walli/blob/master/docs/VisualForce and Component editor_VisualForceEditor.png]]
 
 ### Saving
 
